@@ -7,8 +7,8 @@
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды |2 | |
-| Студент 1 | |azamatmutalip-create |
-| Студент 2 | |kusainivroha2009-coder |
+| Студент 1 |Муталип Азамат |azamatmutalip-create |
+| Студент 2 |Кусаинов Рахат |kusainivroha2009-coder |
 
 ## Условие
 
